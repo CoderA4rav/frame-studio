@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Client portal | FRAME STUDIO</title>
+<link rel="icon" href="../assets/icons/favicon.svg"><link rel="stylesheet" href="../admin/css/admin.css"><script src="js/portal.js" defer></script></head>
+<body><main style="max-width:920px;margin:auto;padding:1.5rem">
+<header style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem"><a class="logo" href="../index.html"><b></b>FRAME STUDIO</a><button class="btn ghost sm" id="out" hidden>Log out</button></header>
+<section id="auth" class="card" style="margin:auto"><form id="login"><h1>Client portal</h1><label>Email<input type="email" name="email" autocomplete="username" required></label>
+<label>Password<input type="password" name="password" autocomplete="current-password" required></label><label class="inline"><input type="checkbox" name="remember"> Keep me signed in</label>
+<button class="btn">Sign in</button><p class="msg" role="status" aria-live="polite"></p><button type="button" class="link" data-show="signup">New here? Create an account</button></form>
+<form id="signup" hidden><h1>Create account</h1><p>Use the email address FRAME STUDIO has on file for you.</p><label>Email<input type="email" name="email" autocomplete="username" required></label>
+<label>Password (12+ characters)<input type="password" name="password" minlength="12" autocomplete="new-password" required></label><button class="btn">Create account</button><p class="msg" role="status" aria-live="polite"></p><button type="button" class="link" data-show="login">Back to sign in</button></form></section>
+<section id="app" hidden aria-live="polite"></section></main></body></html>

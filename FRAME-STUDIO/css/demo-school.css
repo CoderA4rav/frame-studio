@@ -1,0 +1,5 @@
+body{--bg:#FFFFFF;--fg:#0d2a5c;--ac:#0d2a5c;--alt:#EAF4FC;--nav:#fffffff2;--hf:Grotesk,Arial,sans-serif;--r:6px}
+.hero{align-items:center;color:#fff}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d2a5ce6 0,#0d2a5c99 45%,transparent 80%)}.hc{z-index:1}.hc>*{max-width:34rem}.kick{color:#e8c77a}.hero .btn{background:#d9b25a;border-color:#d9b25a;color:#0d2a5c}.sub{max-width:30ch}
+.cards article{background:#fff;border:1px solid #0d2a5c22;border-top:5px solid #d9b25a;padding:1.6rem;border-radius:6px}.tiles article{padding:1.6rem;border-radius:6px;background:#0d2a5c;color:#fff;min-height:170px}.tiles .t1{background:#8ec5ee;color:#0d2a5c}.tiles .t2{background:#d9b25a;color:#0d2a5c}.tiles .t3{background:#fff;color:#0d2a5c;border:1px solid #0d2a5c33}
+.steps span{background:#d9b25a;color:#0d2a5c}.btn{background:#0d2a5c}
+body.d-school h1{font-size:clamp(2.4rem,5vw,4.2rem)}

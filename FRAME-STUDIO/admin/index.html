@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Admin sign in | FRAME STUDIO</title>
+<link rel="icon" href="../assets/icons/favicon.svg"><link rel="stylesheet" href="css/admin.css"><script src="js/login.js" defer></script></head>
+<body class="auth"><aside><a class="logo" href="../index.html"><b></b>FRAME STUDIO</a><h2>Studio admin.</h2><p>Owner access only.</p></aside>
+<main><div class="card">
+<form id="login"><h1>Sign in</h1><label>Email<input type="email" name="email" autocomplete="username" required></label>
+<label>Password<span class="pw"><input type="password" name="password" autocomplete="current-password" required><button type="button" data-toggle>Show</button></span></label>
+<label class="inline"><input type="checkbox" name="remember"> Keep me signed in for 30 days</label>
+<button class="btn">Sign in</button><p class="msg" role="status" aria-live="polite"></p><button type="button" class="link" data-show="forgot">Forgot password?</button></form>
+<form id="forgot" hidden><h1>Reset password</h1><p>Enter your admin email. If it matches, a reset link will be sent.</p><label>Email<input type="email" name="email" required></label>
+<button class="btn">Send reset link</button><p class="msg" role="status" aria-live="polite"></p><button type="button" class="link" data-show="login">Back to sign in</button></form>
+<form id="reset" hidden><h1>New password</h1><label>New password (12+ characters)<span class="pw"><input type="password" name="password" minlength="12" autocomplete="new-password" required><button type="button" data-toggle>Show</button></span></label>
+<button class="btn">Save password</button><p class="msg" role="status" aria-live="polite"></p></form>
+</div></main></body></html>

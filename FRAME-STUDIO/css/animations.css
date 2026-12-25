@@ -1,0 +1,7 @@
+@keyframes rise{from{opacity:0;translate:0 18px}}
+@media(prefers-reduced-motion:no-preference){
+main{animation:fade .4s}.hero>div>*{animation:rise .7s both}.hero .stack img{animation:rise .9s .2s both}
+.reveal{opacity:0;translate:0 24px}.reveal{transition:opacity .6s,translate .6s}.reveal.seen{opacity:1;translate:none}
+@view-transition{navigation:auto}}
+@keyframes fade{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
